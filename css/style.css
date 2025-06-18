@@ -1,0 +1,385 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+
+    margin: 0;
+    padding: 0;
+}
+
+
+html {
+
+    scroll-behavior: smooth;
+}
+
+
+body,html {
+
+    height: 100%;
+    overflow-x: hidden;
+}
+body {
+
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+}
+
+nav .title-page {
+
+    font-family: "Pacifico", sans-serif, cursive;
+    color: #4F46E5;
+    font-weight: 400;
+    font-size: 2.5rem;
+    font-style: italic;
+}
+
+nav .nav-profile {
+
+    
+    display: inline-block;
+    border-radius: 50%;
+    padding: 5px;
+    
+}
+
+nav .profile-name {
+
+    font-family: "Roboto", sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    letter-spacing: 0px;
+    vertical-align: middle;
+}
+
+main {
+    flex:1;
+    margin-top: 4rem;
+    padding-bottom: 10rem;
+}
+
+section {
+
+    max-width: 750px;
+    margin-inline:auto;
+    padding: 1rem;
+    background-color: #fff;
+    margin-top: 3rem;
+    border-radius: 15px;
+    font-family: "Roboto", sans-serif;
+    vertical-align: middle;
+
+    & h2 {
+
+        font-weight: 500;
+        font-size: 2rem;
+        line-height: 28px;
+        vertical-align: middle;
+        color: #374151;
+        
+    }
+
+    & h3 {
+
+        font-weight: 400;
+        font-size: .875rem;
+        line-height: 20px;
+        
+    }
+
+    & h2 + img {
+
+        height: 40px;
+        width: 40px;
+    }
+
+    div + div {
+
+        margin-top: 1rem;
+    }
+}
+
+
+#saldo-total {
+
+
+    p {
+
+        color:#22C55E;
+    }
+
+    .value {
+
+        font-family: "Roboto", sans-serif;
+        font-size: 2rem;
+        color:#000;
+        
+    }
+}
+
+#metas {
+
+
+  & .meta {
+
+    margin-top: 2rem;
+  }
+
+  h3 {
+
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 20px;
+   
+  }
+
+  .amount {
+
+    color:#6B7280;
+    font-size: 14px;
+  }
+
+  .link-meta {
+
+    margin-top: 1rem;
+    text-decoration: none;
+    color:#4F46E5;
+    font-weight: 500;
+    font-size: 14px;
+  }
+}
+
+#acoes {
+
+  
+
+    & .item {
+       
+        width:9.5rem;
+        height:9.5rem;
+        background-color: #F9FAFB;
+        margin: 1rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        border-radius: 8px;
+
+
+            img {
+
+                height:40%;
+                width:40%;
+            }
+
+    }
+}
+#resumo {
+
+    .group-btn {
+
+        background-color: #F3F4F6;
+        border-radius: 18px;
+        border: none;
+    }
+
+    img {
+
+        margin-block: 2rem;
+        margin-inline: auto;
+        width: 100%;
+        height:20rem;
+    }
+}
+
+#transacoes {
+
+
+    .transaction-item {
+
+        margin-top: 1rem;
+        border-bottom: 1px solid #F3F4F6;
+
+        .gain {
+
+
+            color:#22C55E;
+        }
+
+        .loss {
+            color:#EF4444;
+        }
+
+        .gain, .loss {
+
+            font-weight: bold;
+        }
+
+        p {
+
+            font-weight: 400;
+            font-size: 12px;
+            color: #6B7280;
+        }
+
+       img {
+
+        width: 3.5rem;
+       }
+
+       h3 {
+
+            font-size: 16px;
+            font-weight: 500;
+       }
+    }
+}
+
+#categorias-gasto {
+
+   .img-categoria{
+
+        margin-inline: auto;
+        width: 30rem;
+        height: 20rem;
+    }
+
+    .item-gasto {
+
+        width: 1.5rem;
+        height: 1.5rem;
+        border-radius: 50%;
+
+    }
+
+    .item-moradia {
+        background-color: #57B5E7;
+    }
+
+    .item-alimentacao {
+
+        background-color: #8DD3C7;
+    }
+
+    .item-transporte {
+
+        background-color: #FBBF72;
+    }
+
+    .item-lazer {
+
+        background-color: #FC8D62;
+    }
+
+    .item-saude {
+
+        background-color: #BEBADA;
+    }
+
+    .item-outros {
+
+        background-color: #B3DE69;
+    }
+}
+
+#orcamento {
+
+    .item-orcamento {
+
+        h3 {
+
+            font-weight: 500;
+            font-size: 14px;
+        }
+    }
+
+    .orcamento-moradia .progress-bar {
+
+        background-color: #4F46E5;
+    }
+
+    .orcamento-alimentacao .progress-bar {
+
+        background-color: #10B981;
+    }
+
+    .orcamento-transporte .progress-bar {
+
+        background-color: #FBBF72;
+    }
+
+    .orcamento-lazer .progress-bar {
+
+        background-color: #FC8D62;
+    }
+
+    .orcamento-saude .progress-bar {
+
+        background-color: #eb4747;
+    }
+
+    .porcentagem {
+
+        color:#6B7280;
+    }
+}
+
+section + section {
+
+    margin-top: 1.5rem;
+}
+
+
+footer {
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    background-color: #fff;
+    z-index: 10;
+    
+}
+
+.img-footer {
+
+    height: 50px;
+}
+
+
+@media (min-width: 390px) {
+
+    .img-footer {
+
+        height: 60px;
+    }
+}
+
+@media (min-width: 420px) {
+
+    .img-footer {
+
+        height: 80px;
+    }
+}
+
+@media (width> 80em) {
+
+    #categorias-gasto {
+
+        .img-categoria{
+
+            width: 50rem;
+            height: 25rem;
+        }
+    }
+}
